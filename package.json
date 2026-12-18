@@ -1,0 +1,15 @@
+{
+  "name": "node-docker-example",
+  "version": "1.0.0",
+  "description": "Node.js Fibonacci web app (cloud native lab 4)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  },
+  "author": "卢阳",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.16.4"
+  }
+}
